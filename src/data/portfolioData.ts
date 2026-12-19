@@ -63,8 +63,8 @@ export const HERO_LOOKS: HeroLook[] = [
     credit: 'Maison Noir · Autumn Cover Story',
     lensNote: 'Hasselblad 500C/M · 80mm f/2.8',
     photoId: 'photo-hero-chiaroscuro',
-    imageSrc: '/src/assets/images/Warm Café Portrait on a Wooden Bench.png',
-    objectPosition: 'object-top',
+    imageSrc: '/src/assets/images/rosh1.jpeg',
+    objectPosition: 'object-fit',
   },
   {
     id: 'look-limestone',
@@ -98,10 +98,10 @@ export const GALLERY_PHOTOS: PhotoWork[] = [
     location: '',
     year: '2026',
     cameraSpec: 'Hasselblad 500C/M · 80mm f/2.8 · Kodak Portra 400',
-    imageSrc: '/src/assets/images/Warm Café Portrait on a Wooden Bench.png',
+    imageSrc: '/src/assets/images/rosh2.jpeg',
     aspectRatio: '3:4',
     bentoClass: 'md:col-span-5 md:row-span-2',
-    objectPosition: 'object-top',
+    objectPosition: 'object-fit',
     notes: 'Shot on medium format under single-source overhead tungsten softbox in the 3rd arrondissement.',
   },
   {
